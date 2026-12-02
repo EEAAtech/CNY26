@@ -134,23 +134,19 @@
     let knownFiles = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
 
     const links = [
-        { name: "Mogal Guru", id: "tbd" },
-        { name: "Ent: Povitr Amchi sobha", id: "PovitrAmchiSobha" },
-        { name: "Lord Have Mercy", id: "LHMYouth" },
-        { name: "Gloria", id: "tbd" },
+        { name: "Ent: Behold What Manner of Love", id: "BeholdWhatManner" },
+        { name: "Lord Have Mercy", id: "" },
+        { name: "Gloria: DJR", id: "" },
         { name: "Acclamation", id: "AccSeekYeDavidsCty" },
         { name: "POF", id: "PoFkonk" },
-        { name: "Conf: Come Holy Spirit", id: "ComeHolySpirit" },
-        { name: "Conf: Povitr Atmo mhojer denvla", id: "https://www.youtube.com/watch?v=nbsDw7idsgk" },
         { name: "Offertory: Take and Receive", id: "TakeAndRecieve" },
-        { name: "Holy", id: "HolyBukasPalad" },
-        { name: "Proclamation", id: "Gutt1" },
+        { name: "Holy", id: "PovitrNewLyrics" },
         { name: "Great Amen", id: "GreatAmen" },
-        { name: "Amche Bapa", id: "tbd" },
-        { name: "Lamb Of God", id: "DevacheXellieStAndr" },
-        { name: "Comm: Jesus is wonderful", id: "JesusIsWonderful" },
-        { name: "P. Comm: Bless the Lord", id: "BlessTheLord" },
-        { name: "Res: Doriache Tara+ Hail Queen", id: "DoriacheTaraHailQueen" }
+        { name: "Lamb Of God", id: "LoG27Sept26" },
+        { name: "Comm: Long Time Ago", id: "" },
+        { name: "P. Comm: Be Still", id: "" },
+        { name: "P. Comm: Be Still", id: "" },
+        { name: "Res: Kuxal", id: "" }
     ].filter(link => link.id !== "");
 
     async function fileExists(url) {
