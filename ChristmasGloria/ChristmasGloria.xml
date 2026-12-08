@@ -51,7 +51,7 @@
             <group-barline>yes</group-barline>
         </part-group>
         <score-part id="P1">
-            <part-name>Seconds</part-name>
+            <part-name>Main</part-name>
             <score-instrument id="P1-I1">
                 <instrument-name>Choir Aahs</instrument-name>
             </score-instrument>
@@ -61,7 +61,7 @@
             </midi-instrument>
         </score-part>
         <score-part id="P2">
-            <part-name>Main</part-name>
+            <part-name>Seconds</part-name>
             <score-instrument id="P2-I1">
                 <instrument-name>Choir Aahs</instrument-name>
             </score-instrument>
@@ -96,7 +96,7 @@
                 <measure-numbering>none</measure-numbering>
             </print>
             <attributes>
-                <divisions>1</divisions>
+                <divisions>2</divisions>
                 <key>
                     <fifths>2</fifths>
                     <mode>major</mode>
@@ -114,12 +114,12 @@
             <note>
                 <pitch>
                     <step>A</step>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>down</stem>
+                <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>Glo-</text>
@@ -127,14 +127,44 @@
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>A</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">begin</beam>
+                <lyric>
+                    <text>ry</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>G</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <lyric>
+                    <text>to</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>God</text>
@@ -143,30 +173,48 @@
             <note>
                 <pitch>
                     <step>E</step>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
+                <type>eighth</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
                 <lyric>
                     <text>in</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <lyric>
+                    <text>the</text>
                 </lyric>
             </note>
         </measure>
         <measure number="2" width="185">
             <print new-system="no"/>
+            <attributes>
+                <divisions>1</divisions>
+            </attributes>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>D</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>hi-</text>
@@ -174,13 +222,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>5</octave>
+                    <step>E</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>ii</text>
@@ -188,13 +236,14 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>5</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>est</text>
@@ -202,13 +251,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>5</octave>
+                    <step>D</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>and </text>
@@ -217,29 +266,79 @@
         </measure>
         <measure number="3" width="412">
             <print new-system="no"/>
+            <attributes>
+                <divisions>4</divisions>
+            </attributes>
             <note>
                 <pitch>
-                    <step>B</step>
-                    <octave>5</octave>
+                    <step>E</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>down</stem>
+                <type>eighth</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
                 <lyric>
-                    <text>peace</text>
+                    <text>pee-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>5</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
+                <lyric>
+                    <text>ee</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>G</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
+                <lyric>
+                    <text>eace</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <lyric>
+                    <text>to</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>D</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>4</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>His</text>
@@ -247,17 +346,56 @@
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>5</octave>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
+                <type>16th</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
                 <lyric>
                     <text>people</text>
                 </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <tie type="start"/>
+                <voice>1</voice>
+                <type>16th</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
+                <notations>
+                    <tied type="start"/>
+                </notations>
+                <lyric>
+                    <text>on</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <tie type="stop"/>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <notations>
+                    <tied type="stop"/>
+                </notations>
             </note>
         </measure>
         <measure number="4" width="257">
@@ -270,17 +408,19 @@
                     <system-distance>87</system-distance>
                 </system-layout>
             </print>
+            <attributes>
+                <divisions>1</divisions>
+            </attributes>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>D</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>3</duration>
                 <voice>1</voice>
                 <type>half</type>
                 <dot/>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>earth</text>
@@ -297,31 +437,186 @@
         <measure number="5" width="220">
             <print new-system="no"/>
             <note>
-                <rest/>
-                <duration>4</duration>
+                <pitch>
+                    <step>A</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>whole</type>
+                <type>half</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <lyric>
+                    <text>Lord</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>half</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>God</text>
+                </lyric>
             </note>
         </measure>
         <measure number="6" width="247">
             <print new-system="no"/>
             <note>
-                <rest/>
-                <duration>4</duration>
+                <pitch>
+                    <step>D</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>whole</type>
+                <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <lyric>
+                    <text>heaven-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>ly</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>king</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>D</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>al-</text>
+                </lyric>
             </note>
         </measure>
         <measure number="7" width="211">
             <print new-system="no"/>
+            <attributes>
+                <divisions>2</divisions>
+            </attributes>
             <note>
-                <rest/>
-                <duration>4</duration>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>whole</type>
+                <type>eighth</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
+                <lyric>
+                    <text>mi-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
+                <lyric>
+                    <text>ii-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>G</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
+                <lyric>
+                    <text>ty</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+            </note>
+            <note>
+                <pitch>
+                    <step>D</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>God</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>and</text>
+                </lyric>
             </note>
         </measure>
         <measure number="8" width="272">
@@ -334,12 +629,50 @@
                     <system-distance>87</system-distance>
                 </system-layout>
             </print>
+            <attributes>
+                <divisions>1</divisions>
+            </attributes>
             <note>
-                <rest/>
-                <duration>4</duration>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>whole</type>
+                <type>half</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <lyric>
+                    <text>Faa-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>D</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>ther</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>D</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>We</text>
+                </lyric>
             </note>
         </measure>
         <measure number="9" width="338">
@@ -348,20 +681,14 @@
                 <divisions>2</divisions>
             </attributes>
             <note>
-                <rest/>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <staff>1</staff>
-            </note>
-            <note>
                 <pitch>
                     <step>E</step>
                     <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>3</duration>
                 <voice>1</voice>
-                <type>eighth</type>
+                <type>quarter</type>
+                <dot/>
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
@@ -370,21 +697,6 @@
             </note>
             <note>
                 <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">begin</beam>
-                <lyric>
-                    <text>shi-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
                     <step>F</step>
                     <alter>1</alter>
                     <octave>4</octave>
@@ -394,9 +706,8 @@
                 <type>eighth</type>
                 <stem>up</stem>
                 <staff>1</staff>
-                <beam number="1">end</beam>
                 <lyric>
-                    <text>ip</text>
+                    <text>ship</text>
                 </lyric>
             </note>
             <note>
@@ -404,34 +715,42 @@
                     <step>G</step>
                     <octave>4</octave>
                 </pitch>
-                <duration>4</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>half</type>
+                <type>quarter</type>
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>You</text>
                 </lyric>
             </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>we</text>
+                </lyric>
+            </note>
         </measure>
         <measure number="10" width="326">
             <print new-system="no"/>
-            <note>
-                <rest/>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <staff>1</staff>
-            </note>
             <note>
                 <pitch>
                     <step>F</step>
                     <alter>1</alter>
                     <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>3</duration>
                 <voice>1</voice>
-                <type>eighth</type>
+                <type>quarter</type>
+                <dot/>
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
@@ -440,22 +759,6 @@
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">begin</beam>
-                <lyric>
-                    <text>You-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
                     <step>G</step>
                     <octave>4</octave>
                 </pitch>
@@ -464,9 +767,8 @@
                 <type>eighth</type>
                 <stem>up</stem>
                 <staff>1</staff>
-                <beam number="1">end</beam>
                 <lyric>
-                    <text>uu</text>
+                    <text>You</text>
                 </lyric>
             </note>
             <note>
@@ -480,15 +782,22 @@
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>thanks</text>
+                    <text>thanks,</text>
                 </lyric>
             </note>
             <note>
-                <rest/>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
                 <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <lyric>
+                    <text>we</text>
+                </lyric>
             </note>
         </measure>
         <measure number="11" width="343">
@@ -503,7 +812,8 @@
             </print>
             <note>
                 <pitch>
-                    <step>D</step>
+                    <step>F</step>
+                    <alter>1</alter>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
@@ -518,7 +828,7 @@
             </note>
             <note>
                 <pitch>
-                    <step>E</step>
+                    <step>G</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
@@ -533,8 +843,7 @@
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
+                    <step>A</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>2</duration>
@@ -548,13 +857,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
+                    <step>B</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <beam number="1">begin</beam>
                 <lyric>
@@ -563,13 +872,14 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <beam number="1">end</beam>
                 <lyric>
@@ -578,8 +888,8 @@
             </note>
             <note>
                 <pitch>
-                    <step>B</step>
-                    <octave>4</octave>
+                    <step>D</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
@@ -598,13 +908,14 @@
             </attributes>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>Glo-</text>
@@ -612,13 +923,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
+                    <step>B</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>or-</text>
@@ -649,21 +960,79 @@
         <measure number="13" width="249">
             <print new-system="no"/>
             <note>
-                <rest/>
-                <duration>4</duration>
+                <pitch>
+                    <step>A</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>whole</type>
+                <type>half</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <lyric>
+                    <text>Lord</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>half</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>God</text>
+                </lyric>
             </note>
         </measure>
         <measure number="14" width="163">
             <print new-system="no"/>
             <note>
-                <rest/>
-                <duration>4</duration>
+                <pitch>
+                    <step>D</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>whole</type>
+                <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <lyric>
+                    <text>Je-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>sus</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>half</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>Christ</text>
+                </lyric>
             </note>
         </measure>
         <measure number="15" width="358">
@@ -676,21 +1045,155 @@
                     <system-distance>87</system-distance>
                 </system-layout>
             </print>
+            <attributes>
+                <divisions>2</divisions>
+            </attributes>
             <note>
-                <rest/>
-                <duration>4</duration>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>whole</type>
+                <type>eighth</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
+                <lyric>
+                    <text>oo-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
+                <lyric>
+                    <text>on-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>G</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
+                <lyric>
+                    <text>lyy-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <lyric>
+                    <text>yy</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>D</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>Son</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">begin</beam>
+                <lyric>
+                    <text>of</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <lyric>
+                    <text>the</text>
+                </lyric>
             </note>
         </measure>
         <measure number="16" width="138">
             <print new-system="no"/>
+            <attributes>
+                <divisions>1</divisions>
+            </attributes>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>half</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>Faa-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>D</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>ther</text>
+                </lyric>
+            </note>
             <note>
                 <rest/>
-                <duration>4</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>whole</type>
+                <type>quarter</type>
                 <staff>1</staff>
             </note>
         </measure>
@@ -1130,7 +1633,7 @@
             </attributes>
             <note>
                 <pitch>
-                    <step>A</step>
+                    <step>D</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
@@ -1144,7 +1647,7 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
+                    <step>D</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
@@ -1158,7 +1661,7 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
+                    <step>D</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
@@ -1172,14 +1675,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>E</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>ted</text>
@@ -1193,13 +1695,14 @@
             </attributes>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>5</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">begin</beam>
                 <lyric>
@@ -1208,14 +1711,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>E</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">continue</beam>
                 <lyric>
@@ -1224,13 +1726,14 @@
             </note>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>5</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">continue</beam>
                 <lyric>
@@ -1239,13 +1742,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>E</step>
-                    <octave>5</octave>
+                    <step>G</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">end</beam>
                 <lyric>
@@ -1254,14 +1757,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>A</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>right</text>
@@ -1269,13 +1771,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>5</octave>
+                    <step>D</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>hand</text>
@@ -1286,15 +1788,14 @@
             <print new-system="no"/>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>5</octave>
+                    <step>E</step>
+                    <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
+                <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
-                <beam number="1">begin</beam>
                 <lyric>
                     <text>of</text>
                 </lyric>
@@ -1303,40 +1804,27 @@
                 <pitch>
                     <step>F</step>
                     <alter>1</alter>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
-                <beam number="1">continue</beam>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
+                <beam number="1">begin</beam>
                 <lyric>
                     <text>the-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>5</octave>
+                    <step>G</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">end</beam>
                 <lyric>
@@ -1345,58 +1833,32 @@
             </note>
             <note>
                 <pitch>
-                    <step>E</step>
-                    <octave>5</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
+                <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
-                <beam number="1">begin</beam>
                 <lyric>
                     <text>Faa-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
+                    <step>E</step>
                     <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
+                <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
-                <beam number="1">continue</beam>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
                 <lyric>
                     <text>aa</text>
                 </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
             </note>
         </measure>
         <measure number="31" width="109">
@@ -1407,27 +1869,33 @@
             <note>
                 <pitch>
                     <step>D</step>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
-                <duration>3</duration>
+                <duration>2</duration>
                 <voice>1</voice>
                 <type>half</type>
-                <dot/>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>ther</text>
                 </lyric>
             </note>
             <note>
+                <rest/>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <staff>1</staff>
+            </note>
+            <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>5</octave>
+                    <step>D</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>have</text>
@@ -1449,15 +1917,14 @@
             </attributes>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>5</octave>
+                    <step>E</step>
+                    <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
+                <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
-                <beam number="1">begin</beam>
                 <lyric>
                     <text>mer-</text>
                 </lyric>
@@ -1466,40 +1933,27 @@
                 <pitch>
                     <step>F</step>
                     <alter>1</alter>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
-                <beam number="1">continue</beam>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
+                <beam number="1">begin</beam>
                 <lyric>
                     <text>er-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>5</octave>
+                    <step>G</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">end</beam>
                 <lyric>
@@ -1508,58 +1962,32 @@
             </note>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>5</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
+                <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
-                <beam number="1">begin</beam>
                 <lyric>
                     <text>cy</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
+                    <step>E</step>
                     <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
+                <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
-                <beam number="1">continue</beam>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
                 <lyric>
                     <text>on</text>
                 </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
             </note>
         </measure>
         <measure number="33" width="143">
@@ -1570,13 +1998,12 @@
             <note>
                 <pitch>
                     <step>D</step>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
-                <duration>3</duration>
+                <duration>2</duration>
                 <voice>1</voice>
                 <type>half</type>
-                <dot/>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>us</text>
@@ -1589,18 +2016,36 @@
                 <type>quarter</type>
                 <staff>1</staff>
             </note>
-        </measure>
-        <measure number="34" width="257">
-            <print new-system="no"/>
             <note>
                 <pitch>
                     <step>A</step>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>down</stem>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>For</text>
+                </lyric>
+            </note>
+        </measure>
+        <measure number="34" width="257">
+            <print new-system="no"/>
+            <attributes>
+                <divisions>2</divisions>
+            </attributes>
+            <note>
+                <pitch>
+                    <step>A</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>3</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <dot/>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>You</text>
@@ -1608,14 +2053,28 @@
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>G</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>aa-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>lone</text>
@@ -1624,30 +2083,48 @@
             <note>
                 <pitch>
                     <step>E</step>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
+                <type>eighth</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
                 <lyric>
                     <text>are</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <lyric>
+                    <text>the</text>
                 </lyric>
             </note>
         </measure>
         <measure number="35" width="163">
             <print new-system="no"/>
+            <attributes>
+                <divisions>1</divisions>
+            </attributes>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>D</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>Ho-</text>
@@ -1655,13 +2132,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>5</octave>
+                    <step>E</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>ly</text>
@@ -1669,24 +2146,18 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>5</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
+                <type>half</type>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>One</text>
                 </lyric>
-            </note>
-            <note>
-                <rest/>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <staff>1</staff>
             </note>
         </measure>
         <measure number="36" width="352">
@@ -1699,29 +2170,79 @@
                     <system-distance>87</system-distance>
                 </system-layout>
             </print>
+            <attributes>
+                <divisions>2</divisions>
+            </attributes>
             <note>
                 <pitch>
-                    <step>B</step>
-                    <octave>5</octave>
+                    <step>E</step>
+                    <octave>4</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>down</stem>
+                <type>eighth</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
                 <lyric>
                     <text>You-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>5</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
+                <lyric>
+                    <text>a-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>G</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
+                <lyric>
+                    <text>lo-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <lyric>
+                    <text>one</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>D</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>are</text>
@@ -1729,13 +2250,14 @@
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>5</octave>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>the</text>
@@ -1744,17 +2266,18 @@
         </measure>
         <measure number="37" width="133">
             <print new-system="no"/>
+            <attributes>
+                <divisions>1</divisions>
+            </attributes>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>D</step>
+                    <octave>4</octave>
                 </pitch>
-                <duration>3</duration>
+                <duration>2</duration>
                 <voice>1</voice>
                 <type>half</type>
-                <dot/>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>Lord</text>
@@ -1762,23 +2285,27 @@
             </note>
             <note>
                 <rest/>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>quarter</type>
+                <type>half</type>
                 <staff>1</staff>
             </note>
         </measure>
         <measure number="38" width="289">
             <print new-system="no"/>
+            <attributes>
+                <divisions>2</divisions>
+            </attributes>
             <note>
                 <pitch>
                     <step>A</step>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>3</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>down</stem>
+                <type>quarter</type>
+                <dot/>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>You</text>
@@ -1786,14 +2313,28 @@
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>G</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>aa-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>lone</text>
@@ -1802,30 +2343,48 @@
             <note>
                 <pitch>
                     <step>E</step>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
+                <type>eighth</type>
+                <stem>up</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
                 <lyric>
                     <text>are</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <lyric>
+                    <text>the</text>
                 </lyric>
             </note>
         </measure>
         <measure number="39" width="163">
             <print new-system="no"/>
+            <attributes>
+                <divisions>1</divisions>
+            </attributes>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>D</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>mo-</text>
@@ -1833,13 +2392,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>5</octave>
+                    <step>E</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>ost</text>
@@ -1847,24 +2406,18 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>5</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
+                <type>half</type>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>high</text>
                 </lyric>
-            </note>
-            <note>
-                <rest/>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <staff>1</staff>
             </note>
         </measure>
         <measure number="40" width="310">
@@ -1877,43 +2430,62 @@
                     <top-system-distance>43</top-system-distance>
                 </system-layout>
             </print>
+            <attributes>
+                <divisions>2</divisions>
+            </attributes>
             <note>
                 <pitch>
-                    <step>B</step>
-                    <octave>5</octave>
+                    <step>E</step>
+                    <octave>4</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>3</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>down</stem>
+                <type>quarter</type>
+                <dot/>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>Jee</text>
+                    <text>Jee-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>B</step>
-                    <octave>5</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
+                <type>eighth</type>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>ee</text>
+                    <text>ee-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
                     <step>G</step>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>ee-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>sus</text>
@@ -1922,17 +2494,19 @@
         </measure>
         <measure number="41" width="165">
             <print new-system="no"/>
+            <attributes>
+                <divisions>1</divisions>
+            </attributes>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>D</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>3</duration>
                 <voice>1</voice>
                 <type>half</type>
                 <dot/>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>Christ</text>
@@ -1948,276 +2522,84 @@
         </measure>
         <measure number="42" width="242">
             <print new-system="no"/>
-            <note>
-                <rest/>
-                <duration>4</duration>
-                <voice>1</voice>
-                <type>whole</type>
-                <staff>1</staff>
-            </note>
-        </measure>
-        <measure number="43" width="220">
-            <print new-system="no"/>
-            <note>
-                <rest/>
-                <duration>4</duration>
-                <voice>1</voice>
-                <type>whole</type>
-                <staff>1</staff>
-            </note>
-        </measure>
-        <measure number="44" width="367">
-            <print new-system="yes">
-                <system-layout>
-                    <system-margins>
-                        <left-margin>26</left-margin>
-                        <right-margin>0</right-margin>
-                    </system-margins>
-                    <system-distance>87</system-distance>
-                </system-layout>
-            </print>
-            <note>
-                <rest/>
-                <duration>4</duration>
-                <voice>1</voice>
-                <type>whole</type>
-                <staff>1</staff>
-            </note>
-        </measure>
-        <measure number="45" width="200">
-            <print new-system="no"/>
-            <note>
-                <rest/>
-                <duration>4</duration>
-                <voice>1</voice>
-                <type>whole</type>
-                <staff>1</staff>
-            </note>
-        </measure>
-        <measure number="46" width="203">
-            <print new-system="no"/>
+            <attributes>
+                <divisions>2</divisions>
+            </attributes>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>5</octave>
+                    <step>E</step>
+                    <octave>4</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>3</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>down</stem>
+                <type>quarter</type>
+                <dot/>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>Aa-</text>
+                    <text>with</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
                     <step>F</step>
                     <alter>1</alter>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
+                <type>eighth</type>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>aa-</text>
+                    <text>the</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>G</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>Ho-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
                     <step>E</step>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>aa</text>
-                </lyric>
-            </note>
-        </measure>
-        <measure number="47" width="166">
-            <print new-system="no"/>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>mee-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>G</step>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>ee-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>A</step>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>en</text>
-                </lyric>
-            </note>
-            <note>
-                <rest/>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <staff>1</staff>
-            </note>
-        </measure>
-        <measure number="48" width="586">
-            <print new-system="yes">
-                <system-layout>
-                    <system-margins>
-                        <left-margin>26</left-margin>
-                        <right-margin>0</right-margin>
-                    </system-margins>
-                    <system-distance>87</system-distance>
-                </system-layout>
-            </print>
-            <note>
-                <pitch>
-                    <step>B</step>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>Aa-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>A</step>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>aa</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>G</step>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>aa</text>
+                    <text>ly</text>
                 </lyric>
             </note>
         </measure>
-        <measure number="49" width="351">
+        <measure number="43" width="220">
             <print new-system="no"/>
             <note>
                 <pitch>
                     <step>F</step>
                     <alter>1</alter>
-                    <octave>5</octave>
+                    <octave>4</octave>
                 </pitch>
                 <duration>3</duration>
                 <voice>1</voice>
-                <type>half</type>
+                <type>quarter</type>
                 <dot/>
-                <stem>down</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>men</text>
-                </lyric>
-            </note>
-            <note>
-                <rest/>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <staff>1</staff>
-            </note>
-        </measure>
-    </part>
-    <part id="P2">
-        <measure number="1" width="340">
-            <print new-page="yes"/>
-            <attributes>
-                <divisions>2</divisions>
-                <key>
-                    <fifths>2</fifths>
-                    <mode>major</mode>
-                </key>
-                <time>
-                    <beats>4</beats>
-                    <beat-type>4</beat-type>
-                </time>
-                <clef>
-                    <sign>G</sign>
-                    <line>2</line>
-                </clef>
-            </attributes>
-            <note>
-                <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>Glo-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">begin</beam>
-                <lyric>
-                    <text>ry</text>
+                    <text>Spi-</text>
                 </lyric>
             </note>
             <note>
@@ -2230,15 +2612,13 @@
                 <type>eighth</type>
                 <stem>up</stem>
                 <staff>1</staff>
-                <beam number="1">end</beam>
                 <lyric>
-                    <text>to</text>
+                    <text>ii-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
+                    <step>A</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>2</duration>
@@ -2247,7 +2627,7 @@
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>God</text>
+                    <text>rit</text>
                 </lyric>
             </note>
             <note>
@@ -2281,7 +2661,244 @@
                 </lyric>
             </note>
         </measure>
-        <measure number="2" width="185">
+        <measure number="44" width="367">
+            <print new-system="yes">
+                <system-layout>
+                    <system-margins>
+                        <left-margin>26</left-margin>
+                        <right-margin>0</right-margin>
+                    </system-margins>
+                    <system-distance>87</system-distance>
+                </system-layout>
+            </print>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">begin</beam>
+                <lyric>
+                    <text>Glo-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>G</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <lyric>
+                    <text>oo-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>A</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>ry</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>A</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <beam number="1">begin</beam>
+                <lyric>
+                    <text>oo-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>B</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
+                <lyric>
+                    <text>of</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
+                <lyric>
+                    <text>the-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>D</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <lyric>
+                    <text>ee</text>
+                </lyric>
+            </note>
+        </measure>
+        <measure number="45" width="200">
+            <print new-system="no"/>
+            <attributes>
+                <divisions>1</divisions>
+            </attributes>
+            <note>
+                <pitch>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>Faa-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>B</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>aa-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>A</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>ther</text>
+                </lyric>
+            </note>
+            <note>
+                <rest/>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <staff>1</staff>
+            </note>
+        </measure>
+        <measure number="46" width="203">
+            <print new-system="no"/>
+            <attributes>
+                <divisions>2</divisions>
+            </attributes>
+            <note>
+                <pitch>
+                    <step>A</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>3</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <dot/>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>Aa-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>G</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>aa-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>aa-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>aa</text>
+                </lyric>
+            </note>
+        </measure>
+        <measure number="47" width="166">
             <print new-system="no"/>
             <attributes>
                 <divisions>1</divisions>
@@ -2297,7 +2914,7 @@
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>hi-</text>
+                    <text>mee-</text>
                 </lyric>
             </note>
             <note>
@@ -2311,7 +2928,7 @@
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>ii</text>
+                    <text>ee-</text>
                 </lyric>
             </note>
             <note>
@@ -2320,48 +2937,42 @@
                     <alter>1</alter>
                     <octave>4</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>quarter</type>
+                <type>half</type>
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>est</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>and </text>
+                    <text>en</text>
                 </lyric>
             </note>
         </measure>
-        <measure number="3" width="412">
-            <print new-system="no"/>
+        <measure number="48" width="586">
+            <print new-system="yes">
+                <system-layout>
+                    <system-margins>
+                        <left-margin>26</left-margin>
+                        <right-margin>0</right-margin>
+                    </system-margins>
+                    <system-distance>87</system-distance>
+                </system-layout>
+            </print>
             <attributes>
-                <divisions>4</divisions>
+                <divisions>2</divisions>
             </attributes>
             <note>
                 <pitch>
                     <step>E</step>
                     <octave>4</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
                 <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">begin</beam>
                 <lyric>
-                    <text>pee-</text>
+                    <text>Aa-</text>
                 </lyric>
             </note>
             <note>
@@ -2370,14 +2981,14 @@
                     <alter>1</alter>
                     <octave>4</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
                 <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">continue</beam>
                 <lyric>
-                    <text>ee</text>
+                    <text>aa-</text>
                 </lyric>
             </note>
             <note>
@@ -2385,14 +2996,44 @@
                     <step>G</step>
                     <octave>4</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
                 <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">continue</beam>
                 <lyric>
-                    <text>eace</text>
+                    <text>aa-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
+                <lyric>
+                    <text>aa</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>aa</text>
                 </lyric>
             </note>
             <note>
@@ -2402,83 +3043,15 @@
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
-                <lyric>
-                    <text>to</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>4</duration>
-                <voice>1</voice>
                 <type>quarter</type>
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>His</text>
+                    <text>aa</text>
                 </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>16th</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">begin</beam>
-                <lyric>
-                    <text>people</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <tie type="start"/>
-                <voice>1</voice>
-                <type>16th</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
-                <notations>
-                    <tied type="start"/>
-                </notations>
-                <lyric>
-                    <text>on</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <tie type="stop"/>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
-                <notations>
-                    <tied type="stop"/>
-                </notations>
             </note>
         </measure>
-        <measure number="4" width="257">
+        <measure number="49" width="351">
             <print new-system="no"/>
             <attributes>
                 <divisions>1</divisions>
@@ -2493,6 +3066,200 @@
                 <type>half</type>
                 <dot/>
                 <stem>up</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>men</text>
+                </lyric>
+            </note>
+            <note>
+                <rest/>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <staff>1</staff>
+            </note>
+        </measure>
+    </part>
+    <part id="P2">
+        <measure number="1" width="340">
+            <print new-page="yes"/>
+            <attributes>
+                <divisions>1</divisions>
+                <key>
+                    <fifths>2</fifths>
+                    <mode>major</mode>
+                </key>
+                <time>
+                    <beats>4</beats>
+                    <beat-type>4</beat-type>
+                </time>
+                <clef>
+                    <sign>G</sign>
+                    <line>2</line>
+                </clef>
+            </attributes>
+            <note>
+                <pitch>
+                    <step>A</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>half</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>Glo-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>God</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>in</text>
+                </lyric>
+            </note>
+        </measure>
+        <measure number="2" width="185">
+            <print new-system="no"/>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>hi-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>G</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>ii</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>A</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>est</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>A</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>and </text>
+                </lyric>
+            </note>
+        </measure>
+        <measure number="3" width="412">
+            <print new-system="no"/>
+            <note>
+                <pitch>
+                    <step>B</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>half</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>peace</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>A</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>His</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>G</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>people</text>
+                </lyric>
+            </note>
+        </measure>
+        <measure number="4" width="257">
+            <print new-system="no"/>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
+                </pitch>
+                <duration>3</duration>
+                <voice>1</voice>
+                <type>half</type>
+                <dot/>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>earth</text>
@@ -2509,50 +3276,54 @@
         <measure number="5" width="220">
             <print new-system="no"/>
             <note>
-                <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
+                <rest/>
+                <duration>4</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>up</stem>
+                <type>whole</type>
                 <staff>1</staff>
-                <lyric>
-                    <text>Lord</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>half</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>God</text>
-                </lyric>
             </note>
         </measure>
         <measure number="6" width="247">
             <print new-system="no"/>
             <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
+                <rest/>
+                <duration>4</duration>
+                <voice>1</voice>
+                <type>whole</type>
+                <staff>1</staff>
+            </note>
+        </measure>
+        <measure number="7" width="211">
+            <print new-system="no"/>
+            <note>
+                <rest/>
+                <duration>4</duration>
+                <voice>1</voice>
+                <type>whole</type>
+                <staff>1</staff>
+            </note>
+        </measure>
+        <measure number="8" width="272">
+            <print new-system="no"/>
+            <note>
+                <rest/>
+                <duration>4</duration>
+                <voice>1</voice>
+                <type>whole</type>
+                <staff>1</staff>
+            </note>
+        </measure>
+        <measure number="9" width="338">
+            <print new-system="no"/>
+            <attributes>
+                <divisions>2</divisions>
+            </attributes>
+            <note>
+                <rest/>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
+                <type>eighth</type>
                 <staff>1</staff>
-                <lyric>
-                    <text>heaven-</text>
-                </lyric>
             </note>
             <note>
                 <pitch>
@@ -2561,48 +3332,13 @@
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
+                <type>eighth</type>
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>ly</text>
+                    <text>wor-</text>
                 </lyric>
             </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>king</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>al-</text>
-                </lyric>
-            </note>
-        </measure>
-        <measure number="7" width="211">
-            <print new-system="no"/>
-            <attributes>
-                <divisions>2</divisions>
-            </attributes>
             <note>
                 <pitch>
                     <step>E</step>
@@ -2615,43 +3351,13 @@
                 <staff>1</staff>
                 <beam number="1">begin</beam>
                 <lyric>
-                    <text>mi-</text>
+                    <text>shi-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
                     <step>F</step>
                     <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
-                <lyric>
-                    <text>ii-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
-                <lyric>
-                    <text>ty</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
@@ -2660,104 +3366,33 @@
                 <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">end</beam>
-            </note>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
                 <lyric>
-                    <text>God</text>
+                    <text>ip</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
+                    <step>G</step>
                     <octave>4</octave>
                 </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>and</text>
-                </lyric>
-            </note>
-        </measure>
-        <measure number="8" width="272">
-            <print new-system="no"/>
-            <attributes>
-                <divisions>1</divisions>
-            </attributes>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
+                <duration>4</duration>
                 <voice>1</voice>
                 <type>half</type>
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>Faa-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>ther</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>We</text>
+                    <text>You</text>
                 </lyric>
             </note>
         </measure>
-        <measure number="9" width="338">
+        <measure number="10" width="326">
             <print new-system="no"/>
-            <attributes>
-                <divisions>2</divisions>
-            </attributes>
             <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>3</duration>
+                <rest/>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <dot/>
-                <stem>up</stem>
+                <type>eighth</type>
                 <staff>1</staff>
-                <lyric>
-                    <text>wor-</text>
-                </lyric>
             </note>
             <note>
                 <pitch>
@@ -2768,53 +3403,6 @@
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>ship</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>You</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>we</text>
-                </lyric>
-            </note>
-        </measure>
-        <measure number="10" width="326">
-            <print new-system="no"/>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>3</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <dot/>
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
@@ -2823,6 +3411,22 @@
             </note>
             <note>
                 <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>up</stem>
+                <staff>1</staff>
+                <beam number="1">begin</beam>
+                <lyric>
+                    <text>You-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
                     <step>G</step>
                     <octave>4</octave>
                 </pitch>
@@ -2831,8 +3435,9 @@
                 <type>eighth</type>
                 <stem>up</stem>
                 <staff>1</staff>
+                <beam number="1">end</beam>
                 <lyric>
-                    <text>You</text>
+                    <text>uu</text>
                 </lyric>
             </note>
             <note>
@@ -2846,30 +3451,22 @@
                 <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>thanks,</text>
+                    <text>thanks</text>
                 </lyric>
             </note>
             <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
+                <rest/>
                 <duration>2</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
                 <staff>1</staff>
-                <lyric>
-                    <text>we</text>
-                </lyric>
             </note>
         </measure>
         <measure number="11" width="343">
             <print new-page="yes"/>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
+                    <step>D</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
@@ -2884,7 +3481,7 @@
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
+                    <step>E</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
@@ -2899,7 +3496,8 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
+                    <step>F</step>
+                    <alter>1</alter>
                     <octave>4</octave>
                 </pitch>
                 <duration>2</duration>
@@ -2913,13 +3511,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>B</step>
+                    <step>G</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">begin</beam>
                 <lyric>
@@ -2928,14 +3526,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>A</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <beam number="1">end</beam>
                 <lyric>
@@ -2944,8 +3541,8 @@
             </note>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>5</octave>
+                    <step>B</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
@@ -2964,14 +3561,13 @@
             </attributes>
             <note>
                 <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
+                    <step>A</step>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>Glo-</text>
@@ -2979,13 +3575,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>B</step>
+                    <step>G</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>down</stem>
+                <stem>up</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>or-</text>
@@ -3016,232 +3612,40 @@
         <measure number="13" width="249">
             <print new-system="no"/>
             <note>
-                <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
+                <rest/>
+                <duration>4</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>up</stem>
+                <type>whole</type>
                 <staff>1</staff>
-                <lyric>
-                    <text>Lord</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>half</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>God</text>
-                </lyric>
             </note>
         </measure>
         <measure number="14" width="163">
             <print new-system="no"/>
             <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
+                <rest/>
+                <duration>4</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
+                <type>whole</type>
                 <staff>1</staff>
-                <lyric>
-                    <text>Je-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>sus</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>half</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>Christ</text>
-                </lyric>
             </note>
         </measure>
         <measure number="15" width="358">
             <print new-system="no"/>
-            <attributes>
-                <divisions>2</divisions>
-            </attributes>
             <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
+                <rest/>
+                <duration>4</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
+                <type>whole</type>
                 <staff>1</staff>
-                <beam number="1">begin</beam>
-                <lyric>
-                    <text>oo-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
-                <lyric>
-                    <text>on-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
-                <lyric>
-                    <text>lyy-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
-                <lyric>
-                    <text>yy</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>Son</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">begin</beam>
-                <lyric>
-                    <text>of</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
-                <lyric>
-                    <text>the</text>
-                </lyric>
             </note>
         </measure>
         <measure number="16" width="138">
             <print new-system="no"/>
-            <attributes>
-                <divisions>1</divisions>
-            </attributes>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>half</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>Faa-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>ther</text>
-                </lyric>
-            </note>
             <note>
                 <rest/>
-                <duration>1</duration>
+                <duration>4</duration>
                 <voice>1</voice>
-                <type>quarter</type>
+                <type>whole</type>
                 <staff>1</staff>
             </note>
         </measure>
@@ -3665,7 +4069,7 @@
             </attributes>
             <note>
                 <pitch>
-                    <step>D</step>
+                    <step>A</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
@@ -3679,7 +4083,7 @@
             </note>
             <note>
                 <pitch>
-                    <step>D</step>
+                    <step>A</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
@@ -3693,7 +4097,7 @@
             </note>
             <note>
                 <pitch>
-                    <step>D</step>
+                    <step>A</step>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
@@ -3707,13 +4111,14 @@
             </note>
             <note>
                 <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>ted</text>
@@ -3727,14 +4132,13 @@
             </attributes>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
+                    <step>D</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <beam number="1">begin</beam>
                 <lyric>
@@ -3743,13 +4147,14 @@
             </note>
             <note>
                 <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <beam number="1">continue</beam>
                 <lyric>
@@ -3758,14 +4163,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
+                    <step>D</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <beam number="1">continue</beam>
                 <lyric>
@@ -3774,13 +4178,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
+                    <step>E</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <beam number="1">end</beam>
                 <lyric>
@@ -3789,13 +4193,14 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>right</text>
@@ -3803,13 +4208,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
+                    <step>A</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>hand</text>
@@ -3820,14 +4225,15 @@
             <print new-system="no"/>
             <note>
                 <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
+                    <step>G</step>
+                    <octave>5</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
+                <type>eighth</type>
+                <stem>down</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
                 <lyric>
                     <text>of</text>
                 </lyric>
@@ -3836,27 +4242,40 @@
                 <pitch>
                     <step>F</step>
                     <alter>1</alter>
-                    <octave>4</octave>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
-                <beam number="1">begin</beam>
+                <beam number="1">continue</beam>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
                 <lyric>
                     <text>the-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
+                    <step>D</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <beam number="1">end</beam>
                 <lyric>
@@ -3865,32 +4284,58 @@
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
+                    <step>E</step>
+                    <octave>5</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
+                <type>eighth</type>
+                <stem>down</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
                 <lyric>
                     <text>Faa-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>E</step>
+                    <step>A</step>
                     <octave>4</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
+                <type>eighth</type>
+                <stem>down</stem>
                 <staff>1</staff>
+                <beam number="1">continue</beam>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
                 <lyric>
                     <text>aa</text>
                 </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
             </note>
         </measure>
         <measure number="31" width="109">
@@ -3901,33 +4346,27 @@
             <note>
                 <pitch>
                     <step>D</step>
-                    <octave>4</octave>
+                    <octave>5</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>3</duration>
                 <voice>1</voice>
                 <type>half</type>
-                <stem>up</stem>
+                <dot/>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>ther</text>
                 </lyric>
             </note>
             <note>
-                <rest/>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <staff>1</staff>
-            </note>
-            <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
+                    <step>A</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>have</text>
@@ -3941,14 +4380,15 @@
             </attributes>
             <note>
                 <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
+                    <step>G</step>
+                    <octave>5</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
+                <type>eighth</type>
+                <stem>down</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
                 <lyric>
                     <text>mer-</text>
                 </lyric>
@@ -3957,27 +4397,40 @@
                 <pitch>
                     <step>F</step>
                     <alter>1</alter>
-                    <octave>4</octave>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
-                <beam number="1">begin</beam>
+                <beam number="1">continue</beam>
+            </note>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
                 <lyric>
                     <text>er-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
+                    <step>D</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>eighth</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <beam number="1">end</beam>
                 <lyric>
@@ -3986,32 +4439,58 @@
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
+                    <step>D</step>
+                    <octave>5</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
+                <type>eighth</type>
+                <stem>down</stem>
                 <staff>1</staff>
+                <beam number="1">begin</beam>
                 <lyric>
                     <text>cy</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>E</step>
+                    <step>A</step>
                     <octave>4</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
+                <type>eighth</type>
+                <stem>down</stem>
                 <staff>1</staff>
+                <beam number="1">continue</beam>
+            </note>
+            <note>
+                <pitch>
+                    <step>E</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <beam number="1">continue</beam>
                 <lyric>
                     <text>on</text>
                 </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>C</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>eighth</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <beam number="1">end</beam>
             </note>
         </measure>
         <measure number="33" width="143">
@@ -4022,12 +4501,13 @@
             <note>
                 <pitch>
                     <step>D</step>
-                    <octave>4</octave>
+                    <octave>5</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>3</duration>
                 <voice>1</voice>
                 <type>half</type>
-                <stem>up</stem>
+                <dot/>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>us</text>
@@ -4040,36 +4520,18 @@
                 <type>quarter</type>
                 <staff>1</staff>
             </note>
-            <note>
-                <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>For</text>
-                </lyric>
-            </note>
         </measure>
         <measure number="34" width="257">
             <print new-system="no"/>
-            <attributes>
-                <divisions>2</divisions>
-            </attributes>
             <note>
                 <pitch>
                     <step>A</step>
-                    <octave>4</octave>
+                    <octave>5</octave>
                 </pitch>
-                <duration>3</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <dot/>
-                <stem>up</stem>
+                <type>half</type>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>You</text>
@@ -4077,28 +4539,14 @@
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>aa-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>lone</text>
@@ -4107,48 +4555,30 @@
             <note>
                 <pitch>
                     <step>E</step>
-                    <octave>4</octave>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
+                <type>quarter</type>
+                <stem>down</stem>
                 <staff>1</staff>
-                <beam number="1">begin</beam>
                 <lyric>
                     <text>are</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
-                <lyric>
-                    <text>the</text>
                 </lyric>
             </note>
         </measure>
         <measure number="35" width="163">
             <print new-system="no"/>
-            <attributes>
-                <divisions>1</divisions>
-            </attributes>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>Ho-</text>
@@ -4156,13 +4586,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
+                    <step>G</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>ly</text>
@@ -4170,95 +4600,51 @@
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
+                    <step>A</step>
+                    <octave>5</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>up</stem>
+                <type>quarter</type>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>One</text>
                 </lyric>
             </note>
+            <note>
+                <rest/>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <staff>1</staff>
+            </note>
         </measure>
         <measure number="36" width="352">
             <print new-system="no"/>
-            <attributes>
-                <divisions>2</divisions>
-            </attributes>
             <note>
                 <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
+                    <step>B</step>
+                    <octave>5</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
+                <type>half</type>
+                <stem>down</stem>
                 <staff>1</staff>
-                <beam number="1">begin</beam>
                 <lyric>
                     <text>You-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
+                    <step>A</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
-                <lyric>
-                    <text>a-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
-                <lyric>
-                    <text>lo-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
-                <lyric>
-                    <text>one</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>are</text>
@@ -4266,14 +4652,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
+                    <step>G</step>
+                    <octave>5</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>the</text>
@@ -4282,18 +4667,17 @@
         </measure>
         <measure number="37" width="133">
             <print new-system="no"/>
-            <attributes>
-                <divisions>1</divisions>
-            </attributes>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>3</duration>
                 <voice>1</voice>
                 <type>half</type>
-                <stem>up</stem>
+                <dot/>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>Lord</text>
@@ -4301,27 +4685,23 @@
             </note>
             <note>
                 <rest/>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>half</type>
+                <type>quarter</type>
                 <staff>1</staff>
             </note>
         </measure>
         <measure number="38" width="289">
             <print new-system="no"/>
-            <attributes>
-                <divisions>2</divisions>
-            </attributes>
             <note>
                 <pitch>
                     <step>A</step>
-                    <octave>4</octave>
+                    <octave>5</octave>
                 </pitch>
-                <duration>3</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <dot/>
-                <stem>up</stem>
+                <type>half</type>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>You</text>
@@ -4329,28 +4709,14 @@
             </note>
             <note>
                 <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>aa-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>lone</text>
@@ -4359,48 +4725,30 @@
             <note>
                 <pitch>
                     <step>E</step>
-                    <octave>4</octave>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
+                <type>quarter</type>
+                <stem>down</stem>
                 <staff>1</staff>
-                <beam number="1">begin</beam>
                 <lyric>
                     <text>are</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
-                <lyric>
-                    <text>the</text>
                 </lyric>
             </note>
         </measure>
         <measure number="39" width="163">
             <print new-system="no"/>
-            <attributes>
-                <divisions>1</divisions>
-            </attributes>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>mo-</text>
@@ -4408,13 +4756,13 @@
             </note>
             <note>
                 <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
+                    <step>G</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>ost</text>
@@ -4422,78 +4770,65 @@
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
+                    <step>A</step>
+                    <octave>5</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
-                <type>half</type>
-                <stem>up</stem>
+                <type>quarter</type>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>high</text>
                 </lyric>
             </note>
+            <note>
+                <rest/>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <staff>1</staff>
+            </note>
         </measure>
         <measure number="40" width="310">
             <print new-page="yes"/>
-            <attributes>
-                <divisions>2</divisions>
-            </attributes>
             <note>
                 <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
+                    <step>B</step>
+                    <octave>5</octave>
                 </pitch>
-                <duration>3</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <dot/>
-                <stem>up</stem>
+                <type>half</type>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>Jee-</text>
+                    <text>Jee</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
+                    <step>B</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
+                <type>quarter</type>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>ee-</text>
+                    <text>ee</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
                     <step>G</step>
-                    <octave>4</octave>
+                    <octave>5</octave>
                 </pitch>
-                <duration>2</duration>
+                <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>ee-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>sus</text>
@@ -4502,19 +4837,17 @@
         </measure>
         <measure number="41" width="165">
             <print new-system="no"/>
-            <attributes>
-                <divisions>1</divisions>
-            </attributes>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>3</duration>
                 <voice>1</voice>
                 <type>half</type>
                 <dot/>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>Christ</text>
@@ -4530,278 +4863,65 @@
         </measure>
         <measure number="42" width="242">
             <print new-system="no"/>
-            <attributes>
-                <divisions>2</divisions>
-            </attributes>
             <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>3</duration>
+                <rest/>
+                <duration>4</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <dot/>
-                <stem>up</stem>
+                <type>whole</type>
                 <staff>1</staff>
-                <lyric>
-                    <text>with</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>the</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>Ho-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>ly</text>
-                </lyric>
             </note>
         </measure>
         <measure number="43" width="220">
             <print new-system="no"/>
             <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>3</duration>
+                <rest/>
+                <duration>4</duration>
                 <voice>1</voice>
-                <type>quarter</type>
-                <dot/>
-                <stem>up</stem>
+                <type>whole</type>
                 <staff>1</staff>
-                <lyric>
-                    <text>Spi-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>ii-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>rit</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">begin</beam>
-                <lyric>
-                    <text>in</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
-                <lyric>
-                    <text>the</text>
-                </lyric>
             </note>
         </measure>
         <measure number="44" width="367">
             <print new-system="no"/>
             <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
+                <rest/>
+                <duration>4</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
+                <type>whole</type>
                 <staff>1</staff>
-                <beam number="1">begin</beam>
-                <lyric>
-                    <text>Glo-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
-                <lyric>
-                    <text>oo-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>ry</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <beam number="1">begin</beam>
-                <lyric>
-                    <text>oo-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>B</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
-                <lyric>
-                    <text>of</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
-                <lyric>
-                    <text>the-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>5</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>down</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
-                <lyric>
-                    <text>ee</text>
-                </lyric>
             </note>
         </measure>
         <measure number="45" width="200">
             <print new-system="no"/>
-            <attributes>
-                <divisions>1</divisions>
-            </attributes>
+            <note>
+                <rest/>
+                <duration>4</duration>
+                <voice>1</voice>
+                <type>whole</type>
+                <staff>1</staff>
+            </note>
+        </measure>
+        <measure number="46" width="203">
+            <print new-system="no"/>
             <note>
                 <pitch>
-                    <step>C</step>
-                    <alter>1</alter>
+                    <step>A</step>
                     <octave>5</octave>
                 </pitch>
-                <duration>1</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>quarter</type>
+                <type>half</type>
                 <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>Faa-</text>
+                    <text>Aa-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>B</step>
-                    <octave>4</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
@@ -4814,16 +4934,62 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
+                    <step>E</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
-                    <text>ther</text>
+                    <text>aa</text>
+                </lyric>
+            </note>
+        </measure>
+        <measure number="47" width="166">
+            <print new-system="no"/>
+            <note>
+                <pitch>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>mee-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>G</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>ee-</text>
+                </lyric>
+            </note>
+            <note>
+                <pitch>
+                    <step>A</step>
+                    <octave>5</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>down</stem>
+                <staff>1</staff>
+                <lyric>
+                    <text>en</text>
                 </lyric>
             </note>
             <note>
@@ -4834,209 +5000,45 @@
                 <staff>1</staff>
             </note>
         </measure>
-        <measure number="46" width="203">
+        <measure number="48" width="586">
             <print new-system="no"/>
-            <attributes>
-                <divisions>2</divisions>
-            </attributes>
             <note>
                 <pitch>
-                    <step>A</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>3</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <dot/>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>Aa-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>G</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>aa-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>aa-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>aa</text>
-                </lyric>
-            </note>
-        </measure>
-        <measure number="47" width="166">
-            <print new-system="no"/>
-            <attributes>
-                <divisions>1</divisions>
-            </attributes>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>mee-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>ee-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
+                    <step>B</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
                 <type>half</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
-                <lyric>
-                    <text>en</text>
-                </lyric>
-            </note>
-        </measure>
-        <measure number="48" width="586">
-            <print new-system="no"/>
-            <attributes>
-                <divisions>2</divisions>
-            </attributes>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">begin</beam>
                 <lyric>
                     <text>Aa-</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
+                    <step>A</step>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
+                <type>quarter</type>
+                <stem>down</stem>
                 <staff>1</staff>
-                <beam number="1">continue</beam>
                 <lyric>
-                    <text>aa-</text>
+                    <text>aa</text>
                 </lyric>
             </note>
             <note>
                 <pitch>
                     <step>G</step>
-                    <octave>4</octave>
+                    <octave>5</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">continue</beam>
-                <lyric>
-                    <text>aa-</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>1</voice>
-                <type>eighth</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <beam number="1">end</beam>
-                <lyric>
-                    <text>aa</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>F</step>
-                    <alter>1</alter>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
                 <type>quarter</type>
-                <stem>up</stem>
-                <staff>1</staff>
-                <lyric>
-                    <text>aa</text>
-                </lyric>
-            </note>
-            <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>4</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>1</voice>
-                <type>quarter</type>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>aa</text>
@@ -5045,19 +5047,17 @@
         </measure>
         <measure number="49" width="351">
             <print new-system="no"/>
-            <attributes>
-                <divisions>1</divisions>
-            </attributes>
             <note>
                 <pitch>
-                    <step>D</step>
-                    <octave>4</octave>
+                    <step>F</step>
+                    <alter>1</alter>
+                    <octave>5</octave>
                 </pitch>
                 <duration>3</duration>
                 <voice>1</voice>
                 <type>half</type>
                 <dot/>
-                <stem>up</stem>
+                <stem>down</stem>
                 <staff>1</staff>
                 <lyric>
                     <text>men</text>
