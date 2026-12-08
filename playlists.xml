@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<playlists>
+  <playlist name="CNY26" date="2026-12-24" visible="true">
+    <item folder="BeholdWhatManner" title="Ent: Behold What Manner"/>
+    <item folder="KyrieCNY26" title="Kyrie CNY26"/>
+    <item folder="Gloria" title="Gloria"/>
+    <item folder="AccSeekYeDavidsCty" title="Acc: Seek Ye "/>
+    <item folder="RupemBhangar" title="Rupem Bhangar"/>
+    <item folder="PovitrNewLyrics" title="Povitr New Lyrics"/>
+    <item folder="GreatAmen" title="Dox: Great Amen"/>
+    <item folder="LoG27Sept26" title="Lamb of God "/>
+  </playlist>
+</playlists>
