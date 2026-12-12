@@ -1,13 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <playlists>
   <playlist name="CNY26" date="2026-12-24" visible="true">
-    <item folder="BeholdWhatManner" title="Ent: Behold What Manner"/>
-    <item folder="KyrieCNY26" title="Kyrie CNY26"/>
-    <item folder="ChristmasGloria" title="Gloria"/>
-    <item folder="AccSeekYeDavidsCty" title="Acc: Seek Ye"/>
+    <voice id="7131b96d-4627-49c4-bb72-7d402860ee10" name="MIC"/>
+    <voice id="1e4a02f7-2389-479f-ab78-57c0d8a19cef" name="RAP"/>
+    <voice id="00ede77a-c9bf-40c2-b112-a5d19ea8caa0" name="GAB"/>
+    <voice id="292bdedb-919d-4a4a-bf12-33fb32fffa5e" name="URI"/>
+    <item folder="BeholdWhatManner" title="Ent: Behold What Manner">
+      <mapping voice="7131b96d-4627-49c4-bb72-7d402860ee10" number="2"/>
+      <mapping voice="1e4a02f7-2389-479f-ab78-57c0d8a19cef" number="1"/>
+      <mapping voice="292bdedb-919d-4a4a-bf12-33fb32fffa5e" number="1"/>
+      <mapping voice="00ede77a-c9bf-40c2-b112-a5d19ea8caa0" number="2"/>
+    </item>
+    <item folder="KyrieCNY26" title="Kyrie CNY26">
+      <mapping voice="7131b96d-4627-49c4-bb72-7d402860ee10" number="2"/>
+      <mapping voice="1e4a02f7-2389-479f-ab78-57c0d8a19cef" number="2"/>
+      <mapping voice="00ede77a-c9bf-40c2-b112-a5d19ea8caa0" number="3"/>
+      <mapping voice="292bdedb-919d-4a4a-bf12-33fb32fffa5e" number="1"/>
+    </item>
+    <item folder="ChristmasGloria" title="Gloria">
+      <mapping voice="00ede77a-c9bf-40c2-b112-a5d19ea8caa0" number="1"/>
+      <mapping voice="292bdedb-919d-4a4a-bf12-33fb32fffa5e" number="1"/>
+      <mapping voice="7131b96d-4627-49c4-bb72-7d402860ee10" number="3"/>
+      <mapping voice="1e4a02f7-2389-479f-ab78-57c0d8a19cef" number="2"/>
+    </item>
+    <item folder="AccSeekYeDavidsCty" title="Acc: Seek Ye">
+      <mapping voice="7131b96d-4627-49c4-bb72-7d402860ee10" number="3"/>
+      <mapping voice="1e4a02f7-2389-479f-ab78-57c0d8a19cef" number="2"/>
+      <mapping voice="00ede77a-c9bf-40c2-b112-a5d19ea8caa0" number="1"/>
+      <mapping voice="292bdedb-919d-4a4a-bf12-33fb32fffa5e" number="1"/>
+    </item>
     <item folder="RupemBhangar" title="Rupem Bhangar"/>
-    <item folder="PovitrNewLyrics" title="Povitr New Lyrics"/>
-    <item folder="GreatAmen" title="Dox: Great Amen"/>
+    <item folder="PovitrNewLyrics" title="Povitr New Lyrics">
+      <mapping voice="7131b96d-4627-49c4-bb72-7d402860ee10" number="2"/>
+      <mapping voice="1e4a02f7-2389-479f-ab78-57c0d8a19cef" number="2"/>
+      <mapping voice="00ede77a-c9bf-40c2-b112-a5d19ea8caa0" number="3"/>
+      <mapping voice="292bdedb-919d-4a4a-bf12-33fb32fffa5e" number="1"/>
+    </item>
+    <item folder="GreatAmen" title="Dox: Great Amen">
+      <mapping voice="00ede77a-c9bf-40c2-b112-a5d19ea8caa0" number="2"/>
+      <mapping voice="7131b96d-4627-49c4-bb72-7d402860ee10" number="3"/>
+      <mapping voice="1e4a02f7-2389-479f-ab78-57c0d8a19cef" number="3"/>
+      <mapping voice="292bdedb-919d-4a4a-bf12-33fb32fffa5e" number="1"/>
+    </item>
     <item folder="LoG27Sept26" title="Lamb of God"/>
   </playlist>
 </playlists>
