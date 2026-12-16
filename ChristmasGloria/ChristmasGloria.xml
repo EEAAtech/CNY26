@@ -6,7 +6,7 @@
     <identification>
         <encoding>
             <software>Logic Pro</software>
-            <encoding-date>2026-12-08</encoding-date>
+            <encoding-date>2026-12-16</encoding-date>
             <supports attribute="new-system" element="print" type="yes" value="yes"/>
             <supports attribute="new-page" element="print" type="yes" value="yes"/>
         </encoding>
@@ -39,7 +39,7 @@
         </staff-layout>
     </defaults>
     <credit page="1">
-        <credit-words default-x="529" default-y="-1504" font-family="Times" font-size="10" justify="center" valign="bottom">Christmas Glory 2024</credit-words>
+        <credit-words default-x="529" default-y="-1504" font-family="Times" font-size="10" justify="center" valign="bottom">Christmas Glory</credit-words>
     </credit>
     <part-list>
         <part-group number="2" type="start">
@@ -4980,7 +4980,8 @@
             </note>
             <note>
                 <pitch>
-                    <step>A</step>
+                    <step>F</step>
+                    <alter>1</alter>
                     <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
