@@ -234,7 +234,7 @@
                 <staff>1</staff>
             </note>
         </measure>
-        <measure number="17" width="252">
+        <measure number="17" width="254">
             <print new-system="yes">
                 <system-layout>
                     <system-margins>
@@ -1857,7 +1857,7 @@
                 <staff>1</staff>
             </note>
         </measure>
-        <measure number="12" width="193">
+        <measure number="12" width="195">
             <print new-system="no"/>
             <attributes>
                 <divisions>1</divisions>
@@ -1888,7 +1888,7 @@
                 <staff>1</staff>
             </note>
         </measure>
-        <measure number="13" width="143">
+        <measure number="13" width="145">
             <print new-system="no"/>
             <note>
                 <rest/>
@@ -1898,7 +1898,7 @@
                 <staff>1</staff>
             </note>
         </measure>
-        <measure number="14" width="133">
+        <measure number="14" width="125">
             <print new-system="no"/>
             <note>
                 <rest/>
@@ -1917,7 +1917,7 @@
             <note>
                 <pitch>
                     <step>F</step>
-                    <octave>3</octave>
+                    <octave>4</octave>
                 </pitch>
                 <duration>1</duration>
                 <voice>1</voice>
@@ -1931,7 +1931,7 @@
             <note>
                 <pitch>
                     <step>G</step>
-                    <octave>3</octave>
+                    <octave>4</octave>
                 </pitch>
                 <duration>2</duration>
                 <voice>1</voice>
@@ -1947,7 +1947,7 @@
                 <staff>1</staff>
             </note>
         </measure>
-        <measure number="16" width="63">
+        <measure number="16" width="65">
             <print new-system="no"/>
             <note>
                 <rest/>
@@ -1957,7 +1957,7 @@
                 <staff>1</staff>
             </note>
         </measure>
-        <measure number="17" width="252">
+        <measure number="17" width="254">
             <print new-system="no"/>
             <attributes>
                 <divisions>2</divisions>
@@ -3265,7 +3265,7 @@
                 <staff>1</staff>
             </note>
         </measure>
-        <measure number="12" width="193">
+        <measure number="12" width="195">
             <print new-system="no"/>
             <note>
                 <pitch>
@@ -3304,7 +3304,7 @@
                 <beam number="1">end</beam>
             </note>
         </measure>
-        <measure number="13" width="143">
+        <measure number="13" width="145">
             <print new-system="no"/>
             <note>
                 <pitch>
@@ -3353,7 +3353,7 @@
                 <beam number="1">end</beam>
             </note>
         </measure>
-        <measure number="14" width="133">
+        <measure number="14" width="125">
             <print new-system="no"/>
             <attributes>
                 <divisions>1</divisions>
@@ -3414,7 +3414,7 @@
                 <staff>1</staff>
             </note>
         </measure>
-        <measure number="16" width="63">
+        <measure number="16" width="65">
             <print new-system="no"/>
             <note>
                 <rest/>
@@ -3424,7 +3424,7 @@
                 <staff>1</staff>
             </note>
         </measure>
-        <measure number="17" width="252">
+        <measure number="17" width="254">
             <print new-system="no"/>
             <note>
                 <rest/>
@@ -4141,7 +4141,7 @@
                 <staff>2</staff>
             </note>
         </measure>
-        <measure number="12" width="193">
+        <measure number="12" width="195">
             <print new-system="no"/>
             <note>
                 <pitch>
@@ -4175,7 +4175,7 @@
                 <staff>2</staff>
             </note>
         </measure>
-        <measure number="13" width="143">
+        <measure number="13" width="145">
             <print new-system="no"/>
             <note>
                 <rest/>
@@ -4195,13 +4195,31 @@
                 <staff>2</staff>
             </note>
         </measure>
-        <measure number="14" width="133">
+        <measure number="14" width="125">
             <print new-system="no"/>
             <note>
                 <rest/>
-                <duration>4</duration>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>whole</type>
+                <type>half</type>
+                <staff>1</staff>
+            </note>
+            <note>
+                <rest/>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <staff>1</staff>
+            </note>
+            <note>
+                <pitch>
+                    <step>D</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>1</duration>
+                <voice>1</voice>
+                <type>quarter</type>
+                <stem>up</stem>
                 <staff>1</staff>
             </note>
             <backup>
@@ -4209,62 +4227,44 @@
             </backup>
             <note>
                 <rest/>
-                <duration>2</duration>
+                <duration>4</duration>
                 <voice>2</voice>
-                <type>half</type>
-                <staff>2</staff>
-            </note>
-            <note>
-                <rest/>
-                <duration>1</duration>
-                <voice>2</voice>
-                <type>quarter</type>
-                <staff>2</staff>
-            </note>
-            <note>
-                <pitch>
-                    <step>D</step>
-                    <octave>3</octave>
-                </pitch>
-                <duration>1</duration>
-                <voice>2</voice>
-                <type>quarter</type>
-                <stem>down</stem>
+                <type>whole</type>
                 <staff>2</staff>
             </note>
         </measure>
         <measure number="15" width="108">
             <print new-system="no"/>
             <note>
-                <rest/>
-                <duration>4</duration>
+                <pitch>
+                    <step>E</step>
+                    <octave>4</octave>
+                </pitch>
+                <duration>2</duration>
                 <voice>1</voice>
-                <type>whole</type>
+                <type>half</type>
+                <stem>up</stem>
+                <staff>1</staff>
+            </note>
+            <note>
+                <rest/>
+                <duration>2</duration>
+                <voice>1</voice>
+                <type>half</type>
                 <staff>1</staff>
             </note>
             <backup>
                 <duration>4</duration>
             </backup>
             <note>
-                <pitch>
-                    <step>E</step>
-                    <octave>3</octave>
-                </pitch>
-                <duration>2</duration>
-                <voice>2</voice>
-                <type>half</type>
-                <stem>down</stem>
-                <staff>2</staff>
-            </note>
-            <note>
                 <rest/>
-                <duration>2</duration>
+                <duration>4</duration>
                 <voice>2</voice>
-                <type>half</type>
+                <type>whole</type>
                 <staff>2</staff>
             </note>
         </measure>
-        <measure number="16" width="63">
+        <measure number="16" width="65">
             <print new-system="no"/>
             <note>
                 <rest/>
@@ -4284,7 +4284,7 @@
                 <staff>2</staff>
             </note>
         </measure>
-        <measure number="17" width="252">
+        <measure number="17" width="254">
             <print new-system="no"/>
             <attributes>
                 <divisions>2</divisions>
